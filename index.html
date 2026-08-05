@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffb6d9" />
+    <title>Will You Be Mine?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <p class="tag">A little note for you</p>
+        <h1>Will you be my girlfriend, <span id="herName">Franny</span>?</h1>
+        <p class="message">
+          <span id="herNameInline" class="name-highlight">Franny</span>, you have been the brightest light in my everyday life.
+          The moments we’ve shared have never felt rushed, and I’ve grown to love the warmth, sweetness,
+          and care you bring into every moment. I want to know you more, keep making memories with you,
+          and be lucky enough to call you mine. Would you do me the honor of being my girlfriend?
+        </p>
+
+        <div class="heart-row" aria-hidden="true">
+          <span>❤</span>
+          <span>🐱</span>
+          <span>❤</span>
+        </div>
+
+        <div class="share-box">
+          <p class="share-label">Share this link:</p>
+          <p id="shareLink" class="share-link"></p>
+        </div>
+
+        <div class="actions">
+          <button id="yesBtn" class="btn btn-yes">Yes, absolutely</button>
+          <button id="copyLinkBtn" class="btn btn-copy">Copy link</button>
+          <button id="shareBtn" class="btn btn-share">Share link</button>
+          <button id="noBtn" class="btn btn-no">Maybe later</button>
+        </div>
+
+        <div id="responseBox" class="response hidden">
+          <p>Yay! I promise this will be something you never regret 💖🐾</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
